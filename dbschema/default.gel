@@ -1,0 +1,76 @@
+module default {
+    type Person {
+        required name: str;
+    }
+
+    type Course {
+        required name: str;
+        required link main_lecturer: Person;
+    }
+
+    type Room {
+        required name: str;
+        required capacity: int32;
+    }
+
+    type StudentGroup {
+        required multi link students: Person;
+    }
+
+    type Class {
+        required link course: Course;
+        required starts_at: datetime;
+        required ends_at: datetime;
+        required link room: Room;
+        required link student_group: StudentGroup;
+        required teacher: Person;
+
+        access policy room_can_accommodate_group deny all using (
+            count(.student_group.students) > .room.capacity
+        );
+
+        access policy no_overlaps
+        allow insert, update
+        using (
+            not exists (
+                select detached Class 
+                    filter .id != __subject__.id
+                    and .room = __subject__.room
+                    and (
+                        (__subject__.starts_at < .ends_at)
+                        and
+                        (__subject__.ends_at > .starts_at)
+                    )
+            )
+        )
+        {
+            errmessage := "A class is already scheduled in this room at this time.";
+        }
+
+        constraint expression on (
+            .ends_at > .starts_at
+        ) {
+            errmessage := "Class end time must be after the start time.";
+        }
+    }
+
+    type CalendarWeek {
+        required starts_at: datetime;
+        required ends_at: datetime;
+        multi link classes: Class;
+    }
+
+    type GroupSemesterPlan {
+        required student_group: StudentGroup;
+        required multi weeks: CalendarWeek;
+    }
+
+    type Semester {
+        required multi semester_plans: GroupSemesterPlan;
+    }
+
+    type AcademicYear {
+        required winter_semester: Semester;
+        required summer_semester: Semester;
+    }
+}
