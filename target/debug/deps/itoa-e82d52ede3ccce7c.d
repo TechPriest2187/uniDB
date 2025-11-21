@@ -1,0 +1,8 @@
+C:\Users\Nazar\Desktop\uniDB\target\debug\deps\itoa-e82d52ede3ccce7c.d: C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\lib.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\udiv128.rs
+
+C:\Users\Nazar\Desktop\uniDB\target\debug\deps\libitoa-e82d52ede3ccce7c.rlib: C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\lib.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\udiv128.rs
+
+C:\Users\Nazar\Desktop\uniDB\target\debug\deps\libitoa-e82d52ede3ccce7c.rmeta: C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\lib.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\udiv128.rs
+
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\lib.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.15\src\udiv128.rs:

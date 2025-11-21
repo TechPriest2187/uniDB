@@ -1,0 +1,12 @@
+C:\Users\Nazar\Desktop\uniDB\target\debug\deps\snafu-bdd6248a3a3c3bbe.d: C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\lib.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\backtrace_impl_std.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\once_bool.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\error_chain.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\boxed_impls.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\Snafu.md C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.md
+
+C:\Users\Nazar\Desktop\uniDB\target\debug\deps\libsnafu-bdd6248a3a3c3bbe.rmeta: C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\lib.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\backtrace_impl_std.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\once_bool.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\error_chain.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\boxed_impls.rs C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\Snafu.md C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.md
+
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\lib.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\backtrace_impl_std.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\once_bool.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\error_chain.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\boxed_impls.rs:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\Snafu.md:
+C:\Users\Nazar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\snafu-0.8.9\src\report.md:
