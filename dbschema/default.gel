@@ -4,12 +4,16 @@ module default {
     }
 
     type Course {
-        required name: str;
+        required name: str{
+            constraint exclusive;
+        };
         required link main_lecturer: Person;
     }
 
     type Room {
-        required name: str;
+        required name: str{
+            constraint exclusive;
+        };
         required capacity: int32;
     }
 

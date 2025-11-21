@@ -1,0 +1,2 @@
+fn(RequestContext<()>) -> impl Future<Output = Result<HttpResponseOk<Project>, HttpError>> {<impl std::convert::From<myapi_projects_get_project> for ApiEndpoint<<RequestContext<()> as RequestContextArgument>::Context>>::from::myapi_projects_get_project}
+fn(RequestContext<()>) -> impl Future<Output = Result<HttpResponseOk<Project>, HttpError>> {<impl std::convert::From<myapi_projects_get_project> for ApiEndpoint<<RequestContext<()> as RequestContextArgument>::Context>>::from::myapi_projects_get_project}: dropshot::handler::HttpHandlerFunc<_, _, _>
